@@ -2,7 +2,7 @@
 
 <p align="center"><strong>Full-stack developer at Jobsyme</strong> &nbsp; · &nbsp; Hyderabad, India</p>
 
-<p align="center"><a href="https://golden-neuron-kt.lovable.app/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/krishna-teja-rachelli-175b04425/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:luckykt16@gmail.com">Email me</a></p>
+<p align="center"><a href="https://portfolio-eight-psi-72.vercel.app/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/krishna-teja-rachelli-175b04425/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:luckykt16@gmail.com">Email me</a></p>
 
 <h2>Selected work</h2>
 
